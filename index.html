@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gautam Kumar | Cybersecurity Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Refined dark theme scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #020617;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #334155;
+        }
+        /* Hide default details marker and animate chevron */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] .chevron {
+            transform: rotate(180deg);
+        }
+        /* Subtle ambient radial glow behind hero */
+        .hero-glow {
+            background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.14) 0%, rgba(6, 182, 212, 0.06) 35%, rgba(2, 6, 23, 0) 70%);
+        }
+    </style>
+</head>
+<body class="bg-[#020617] text-slate-300 font-sans antialiased selection:bg-emerald-500/20 selection:text-emerald-300 relative overflow-x-hidden">
+
+    <!-- Subtle Ambient Glow Behind Hero -->
+    <div class="pointer-events-none absolute inset-x-0 top-0 h-[520px] hero-glow z-0"></div>
+
+    <!-- 1. Sticky Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#020617]/80 border-b border-slate-800/60">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 text-white font-semibold tracking-tight hover:text-emerald-400 transition-colors">
+                <span class="relative flex h-2.5 w-2.5">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.7)]"></span>
+                </span>
+                <span>Gautam Kumar</span>
+            </a>
+            <nav class="hidden sm:flex items-center gap-6 text-sm text-slate-400">
+                <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                <a href="#labs" class="hover:text-white transition-colors">Labs</a>
+                <a href="#roadmap" class="hover:text-white transition-colors">Roadmap</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </nav>
+            <a href="#contact" class="sm:hidden text-xs font-mono px-3 py-1.5 rounded-lg border border-slate-800/80 bg-slate-900/60 text-slate-200 hover:border-emerald-500/40 transition-colors">
+                Contact
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Container: Every main section is a direct sibling -->
+    <main class="relative z-10 max-w-4xl mx-auto px-6 py-12 space-y-20">
+
+        <!-- 2. Hero Section -->
+        <section class="space-y-8 pt-2">
+            <div class="space-y-4">
+                <!-- Status Pill -->
+                <div class="inline-flex items-center gap-2 font-mono text-xs text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3.5 py-1.5 rounded-full">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                    </span>
+                    <span>Open to Cybersecurity Internships</span>
+                </div>
+
+                <!-- Headline & Subheading -->
+                <div class="space-y-2">
+                    <h1 class="text-4xl sm:text-5xl font-bold text-white tracking-tight">
+                        Gautam Kumar
+                    </h1>
+                    <p class="text-xl sm:text-2xl font-medium text-slate-200 tracking-tight">
+                        Building a solid foundation in IT, Linux &amp; practical cybersecurity.
+                    </p>
+                </div>
+
+                <!-- Brief Intro -->
+                <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    BCA Student at Manipal University Jaipur &amp; Computer Lab Administrator focused on hands-on troubleshooting, Linux CLI, networking fundamentals, and practical security labs.
+                </p>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#labs" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-[#020617] font-semibold text-sm transition-all duration-300 shadow-[0_0_20px_rgba(16,185,129,0.2)]">
+                        View Practical Labs
+                    </a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl bg-slate-900/60 hover:bg-slate-800/80 text-slate-200 border border-slate-700/80 hover:border-emerald-500/40 font-medium text-sm transition-all duration-300 backdrop-blur-sm">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+
+            <!-- Compact Terminal Card -->
+            <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 overflow-hidden shadow-2xl">
+                <div class="flex items-center justify-between px-4 py-2.5 bg-slate-950/70 border-b border-slate-800/80">
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+                    </div>
+                    <span class="font-mono text-xs text-slate-500">gautam@linux: ~</span>
+                    <div class="w-8"></div>
+                </div>
+                <div class="p-5 font-mono text-xs sm:text-sm space-y-3 text-slate-300 leading-relaxed">
+                    <div>
+                        <span class="text-emerald-400">gautam@linux</span>:<span class="text-cyan-400">~</span>$ whoami
+                        <p class="text-slate-400 mt-1">gautam-kumar &mdash; BCA Student, Computer Teacher &amp; Lab Administrator</p>
+                    </div>
+                    <div>
+                        <span class="text-emerald-400">gautam@linux</span>:<span class="text-cyan-400">~</span>$ cat focus.txt
+                        <p class="text-slate-400 mt-1">IT Support &bull; Linux CLI &bull; Networking &bull; Web App Security &bull; TryHackMe</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Experience Section -->
+        <section id="experience" class="space-y-6">
+            <div class="space-y-1 border-b border-slate-800/80 pb-3">
+                <p class="font-mono text-xs text-emerald-400 uppercase tracking-wider">Background</p>
+                <h2 class="text-2xl font-semibold text-white tracking-tight">Experience</h2>
+            </div>
+
+            <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 p-6 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white">Computer Teacher &amp; Lab Administrator</h3>
+                        <p class="text-sm font-mono text-emerald-400 mt-0.5">Disha Public School</p>
+                    </div>
+                    <span class="inline-flex w-fit items-center px-3 py-1 rounded-md font-mono text-xs bg-slate-800/80 text-slate-300 border border-slate-700/60">
+                        Present
+                    </span>
+                </div>
+                <ul class="space-y-2.5 text-sm text-slate-400 list-disc list-inside leading-relaxed">
+                    <li>Teach computer fundamentals, Python basics, and HTML/CSS.</li>
+                    <li>Manage and maintain ~10&ndash;15 Windows lab and office systems (software setup, Python, VS Code, VLC, remote management).</li>
+                    <li>Handle day-to-day hardware, OS, and local Wi-Fi/router troubleshooting.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 4. Practical Labs Section -->
+        <section id="labs" class="space-y-6">
+            <div class="space-y-1 border-b border-slate-800/80 pb-3">
+                <p class="font-mono text-xs text-emerald-400 uppercase tracking-wider">Proof of Work</p>
+                <h2 class="text-2xl font-semibold text-white tracking-tight">Practical Labs &amp; Hands-on Work</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 p-6 flex flex-col justify-between space-y-5">
+                    <div class="space-y-2">
+                        <h3 class="text-base font-semibold text-white">Linux CLI &amp; Bash Scripting</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Practiced file permissions (<code class="font-mono text-xs text-emerald-300 bg-slate-950/70 px-1.5 py-0.5 rounded border border-slate-800">chmod</code>), Linux file management, variables, arrays, and conditionals in Bash.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">Linux</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">Bash</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">Termux/NetHunter</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 p-6 flex flex-col justify-between space-y-5">
+                    <div class="space-y-2">
+                        <h3 class="text-base font-semibold text-white">WannaCry Test Environment</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Isolated test lab setup to understand ransomware behavior and system hacking concepts safely.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">VM Lab</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">Windows/Linux</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 p-6 flex flex-col justify-between space-y-5">
+                    <div class="space-y-2">
+                        <h3 class="text-base font-semibold text-white">Web Server &amp; Ubuntu Setup</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Configured Ubuntu, Linux file sharing, and hosted a local site using Apache.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">Ubuntu</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">Apache</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">CLI</span>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 p-6 flex flex-col justify-between space-y-5">
+                    <div class="space-y-2">
+                        <h3 class="text-base font-semibold text-white">TryHackMe Hands-on Practice</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Practiced SSH, networking fundamentals, Linux navigation, and basic web app security concepts.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">TryHackMe</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">SSH</span>
+                        <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-slate-950/70 text-slate-300 border border-slate-800/80">Linux</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Learning Roadmap Section -->
+        <section id="roadmap" class="space-y-6">
+            <div class="space-y-1 border-b border-slate-800/80 pb-3">
+                <p class="font-mono text-xs text-emerald-400 uppercase tracking-wider">Continuous Learning</p>
+                <h2 class="text-2xl font-semibold text-white tracking-tight">Learning Roadmap</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Module 1 -->
+                <details class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-slate-800/30 transition-colors">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+                            <span class="text-sm sm:text-base font-medium text-white">Module 1 &middot; Introduction &amp; Security Concepts</span>
+                            <span class="inline-flex w-fit font-mono text-xs px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Completed</span>
+                        </div>
+                        <svg class="chevron w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </summary>
+                    <div class="px-5 pb-5 pt-3 border-t border-slate-800/80 text-sm text-slate-400 leading-relaxed">
+                        Cybersecurity paths, WannaCry ransomware overview, test lab setup, and execution analysis.
+                    </div>
+                </details>
+
+                <!-- Module 2 -->
+                <details class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-slate-800/30 transition-colors">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+                            <span class="text-sm sm:text-base font-medium text-white">Module 2 &middot; Linux &amp; Python Fundamentals</span>
+                            <span class="inline-flex w-fit font-mono text-xs px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Completed</span>
+                        </div>
+                        <svg class="chevron w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </summary>
+                    <div class="px-5 pb-5 pt-3 border-t border-slate-800/80 text-sm text-slate-400 leading-relaxed">
+                        Introduction to Linux, file permissions &amp; text editors, essential file management, servers, Bash scripting (variables, arrays, conditionals), and Python fundamentals.
+                    </div>
+                </details>
+
+                <!-- Module 3 -->
+                <details class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-slate-800/30 transition-colors">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+                            <span class="text-sm sm:text-base font-medium text-white">Module 3 &middot; Foundations of Information Security</span>
+                            <span class="inline-flex w-fit font-mono text-xs px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Completed</span>
+                        </div>
+                        <svg class="chevron w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </summary>
+                    <div class="px-5 pb-5 pt-3 border-t border-slate-800/80 text-sm text-slate-400 leading-relaxed">
+                        Active &amp; passive information gathering, common threat vectors &amp; malicious code, modern attack methodologies.
+                    </div>
+                </details>
+
+                <!-- Module 4 (Active / Open by default) -->
+                <details open class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-emerald-500/30 hover:border-emerald-500/50 transition-all duration-300 overflow-hidden">
+                    <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-slate-800/30 transition-colors">
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+                            <span class="text-sm sm:text-base font-medium text-white">Module 4 &middot; Application Security &amp; Penetration Testing</span>
+                            <span class="inline-flex w-fit font-mono text-xs px-2.5 py-0.5 rounded-md bg-amber-500/10 text-amber-400 border border-amber-500/20">In Progress</span>
+                        </div>
+                        <svg class="chevron w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </summary>
+                    <div class="px-5 pb-5 pt-3 border-t border-slate-800/80 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm leading-relaxed">
+                        <div class="space-y-1.5">
+                            <p class="font-mono text-xs text-emerald-400 uppercase tracking-wider">Completed</p>
+                            <p class="text-slate-300">How websites work, WebApp security concepts (cookies, sessions), hacking first website lab, Ubuntu setup &amp; file sharing, Apache hosting.</p>
+                        </div>
+                        <div class="space-y-1.5">
+                            <p class="font-mono text-xs text-slate-400 uppercase tracking-wider">Up Next</p>
+                            <p class="text-slate-400">Website defacement practical, Burp Suite setup, OWASP Top 10 (2025), Bug Bounty workflow (recon, CSRF &amp; RCE).</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+            <p class="font-mono text-xs text-slate-500 pt-1">
+                Next Planned Tracks: Ethical Hacking &rarr; Linux Administration &rarr; Python for Security
+            </p>
+        </section>
+
+        <!-- 6. Skills Section -->
+        <section id="skills" class="space-y-6">
+            <div class="space-y-1 border-b border-slate-800/80 pb-3">
+                <p class="font-mono text-xs text-emerald-400 uppercase tracking-wider">Core Competencies</p>
+                <h2 class="text-2xl font-semibold text-white tracking-tight">Skills</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- IT & Systems -->
+                <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 p-6 space-y-4">
+                    <h3 class="text-sm font-mono text-emerald-400 uppercase tracking-wider">IT &amp; Systems</h3>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li>Windows Troubleshooting</li>
+                        <li>Lab Management</li>
+                        <li>Hardware &amp; Wi-Fi Support</li>
+                        <li>VS Code &amp; Python Setup</li>
+                    </ul>
+                </div>
+
+                <!-- Security & Linux -->
+                <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 p-6 space-y-4">
+                    <h3 class="text-sm font-mono text-emerald-400 uppercase tracking-wider">Security &amp; Linux</h3>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li>Kali Linux / NetHunter</li>
+                        <li>Termux</li>
+                        <li>Bash Scripting</li>
+                        <li>File Permissions</li>
+                        <li>TryHackMe Labs</li>
+                    </ul>
+                </div>
+
+                <!-- Web & Code -->
+                <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 hover:border-emerald-500/40 transition-all duration-300 p-6 space-y-4">
+                    <h3 class="text-sm font-mono text-emerald-400 uppercase tracking-wider">Web &amp; Code</h3>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li>Python Basics</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>Apache Local Hosting</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Contact & Footer Section -->
+        <section id="contact" class="space-y-8 pt-2">
+            <div class="rounded-2xl bg-slate-900/60 backdrop-blur-sm border border-slate-800/80 border-t-2 border-t-emerald-500/70 hover:border-emerald-500/40 transition-all duration-300 p-8 sm:p-10 text-center space-y-4 shadow-xl">
+                <h2 class="text-2xl sm:text-3xl font-semibold text-white tracking-tight">
+                    Let's Connect
+                </h2>
+                <p class="text-sm sm:text-base text-slate-400 max-w-xl mx-auto leading-relaxed">
+                    Actively looking for Cybersecurity / IT Security internship opportunities where I can contribute, learn, and grow.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    <a href="mailto:Pr.gautam9060@gmail.com" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-[#020617] font-semibold text-sm transition-all duration-300 shadow-[0_0_20px_rgba(16,185,129,0.2)]">
+                        Email
+                    </a>
+                    <a href="https://github.com/Gautamsedu" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-slate... class="px-5 py-2.5 rounded-xl bg-slate-950/60 hover:bg-slate-800/80 text-slate-200 border border-slate-700/80 hover:border-emerald-500/40 font-medium text-sm transition-all duration-300">
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/gautamkumar-cyber" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-slate... class="px-5 py-2.5 rounded-xl bg-slate-950/60 hover:bg-slate-800/80 text-slate-200 border border-slate-700/80 hover:border-emerald-500/40 font-medium text-sm transition-all duration-300">
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <footer class="text-center font-mono text-xs text-slate-500 pb-4">
+                &copy; 2026 Gautam Kumar &bull; Built with honesty &amp; continuous learning.
+            </footer>
+        </section>
+
+    </main>
+
+</body>
+</html>
